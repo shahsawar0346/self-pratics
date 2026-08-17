@@ -46,7 +46,7 @@ function App() {
           <span>WELCOME TO SHOPEASE</span>
 
           <h1>
-            Find Everything
+            Find Everything Here
             <br />
             <strong>You Love</strong>
           </h1>
